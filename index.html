@@ -247,11 +247,43 @@
             <div class="form-group">
                 <label for="izvjesce">Izvješće</label>
                 <select id="izvjesce" required>
-                    <option value="">Odaberi izvješće...</option>
-                    <option value="prijevoz do ureda" selected>Prijevoz do ureda</option>
-                    <option value="posjeta klijentu">Posjeta klijentu</option>
-                    <option value="službeni put">Službeni put</option>
-                    <option value="prijevoz na sastanak">Prijevoz na sastanak</option>
+                    <option value="" selected>Odaberi izvješće...</option>
+                    <optgroup label="Klijent – projekt">
+                        <option>Odlazak klijentu radi poslovnog sastanka i dogovora o projektu</option>
+                        <option>Odlazak klijentu radi analize poslovnih procesa i prikupljanja zahtjeva</option>
+                        <option>Odlazak klijentu radi predstavljanja ponude i prezentacije aplikacije</option>
+                        <option>Odlazak klijentu radi dogovora o izmjenama programa</option>
+                        <option>Odlazak klijentu radi primopredaje projekta</option>
+                    </optgroup>
+                    <optgroup label="Klijent – tehnički rad">
+                        <option>Odlazak klijentu radi instalacije i podešavanja programa</option>
+                        <option>Odlazak klijentu radi testiranja i nadogradnje programa</option>
+                        <option>Odlazak klijentu radi otklanjanja grešaka u programu</option>
+                        <option>Odlazak klijentu radi povezivanja sustava</option>
+                        <option>Odlazak klijentu radi prijenosa i zaštite podataka</option>
+                        <option>Odlazak klijentu radi edukacije korisnika</option>
+                        <option>Odlazak klijentu radi tehničke podrške</option>
+                        <option>Odlazak klijentu radi održavanja računala, poslužitelja i mrežne opreme</option>
+                        <option>Odlazak klijentu radi preuzimanja ili dostave opreme</option>
+                    </optgroup>
+                    <optgroup label="Oprema i dobavljači">
+                        <option>Odlazak dobavljaču radi nabave računalne i mrežne opreme</option>
+                        <option>Odlazak dobavljaču radi reklamacije ili zamjene neispravne opreme</option>
+                        <option>Dostava poslovne računalne opreme na servis</option>
+                        <option>Preuzimanje poslovne računalne opreme sa servisa</option>
+                        <option>Odlazak u podatkovni centar radi instalacije ili održavanja poslužitelja</option>
+                        <option>Odlazak radi nabave uredskog materijala za poslovne potrebe</option>
+                    </optgroup>
+                    <optgroup label="Suradnici i edukacija">
+                        <option>Odlazak na sastanak s projektnim suradnicima radi razvoja aplikacije</option>
+                        <option>Odlazak na poslovnu edukaciju, radionicu ili stručni skup</option>
+                    </optgroup>
+                    <optgroup label="Administracija">
+                        <option>Odlazak knjigovodstvu radi predaje dokumentacije i poslovnog sastanka</option>
+                        <option>Odlazak u banku radi dokumentacije poslovnog računa</option>
+                        <option>Odlazak u Poreznu upravu radi poslovne dokumentacije</option>
+                        <option>Odlazak u poštu ili kurirsku službu radi slanja poslovne opreme ili dokumentacije</option>
+                    </optgroup>
                     <option value="custom">✏️ Custom (unesi ispod)</option>
                 </select>
 

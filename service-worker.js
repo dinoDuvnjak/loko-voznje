@@ -1,4 +1,4 @@
-const CACHE_NAME = 'loko-voznje-v3';
+const CACHE_NAME = 'loko-voznje-v4';
 const urlsToCache = [
   './index.html',
   './manifest.json',

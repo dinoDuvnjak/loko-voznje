@@ -22,13 +22,34 @@ const CONFIG = {
   STOPA_NADOKNADE: 0.5, // EUR po kilometru
   
   // Opcije za izvješće (dropdown)
+  // Isti popis kao u index.html (padajući izbornik)
   IZVJESCE_OPCIJE: [
-    'prijevoz do ureda',
-    'posjeta klijentu',
-    'službeni put',
-    'prijevoz na sastanak',
-    'inspekcijski nadzor',
-    'servisiranje vozila'
+    'Odlazak klijentu radi poslovnog sastanka i dogovora o projektu',
+    'Odlazak klijentu radi analize poslovnih procesa i prikupljanja zahtjeva',
+    'Odlazak klijentu radi predstavljanja ponude i prezentacije aplikacije',
+    'Odlazak klijentu radi dogovora o izmjenama programa',
+    'Odlazak klijentu radi primopredaje projekta',
+    'Odlazak klijentu radi instalacije i podešavanja programa',
+    'Odlazak klijentu radi testiranja i nadogradnje programa',
+    'Odlazak klijentu radi otklanjanja grešaka u programu',
+    'Odlazak klijentu radi povezivanja sustava',
+    'Odlazak klijentu radi prijenosa i zaštite podataka',
+    'Odlazak klijentu radi edukacije korisnika',
+    'Odlazak klijentu radi tehničke podrške',
+    'Odlazak klijentu radi održavanja računala, poslužitelja i mrežne opreme',
+    'Odlazak klijentu radi preuzimanja ili dostave opreme',
+    'Odlazak dobavljaču radi nabave računalne i mrežne opreme',
+    'Odlazak dobavljaču radi reklamacije ili zamjene neispravne opreme',
+    'Dostava poslovne računalne opreme na servis',
+    'Preuzimanje poslovne računalne opreme sa servisa',
+    'Odlazak u podatkovni centar radi instalacije ili održavanja poslužitelja',
+    'Odlazak radi nabave uredskog materijala za poslovne potrebe',
+    'Odlazak na sastanak s projektnim suradnicima radi razvoja aplikacije',
+    'Odlazak na poslovnu edukaciju, radionicu ili stručni skup',
+    'Odlazak knjigovodstvu radi predaje dokumentacije i poslovnog sastanka',
+    'Odlazak u banku radi dokumentacije poslovnog računa',
+    'Odlazak u Poreznu upravu radi poslovne dokumentacije',
+    'Odlazak u poštu ili kurirsku službu radi slanja poslovne opreme ili dokumentacije'
   ],
   
   // Mjeseci na hrvatskom
@@ -42,7 +63,7 @@ function testAPI() {
   // Simuliraj POST request
   const testData = {
     prijedeniKm: 15,
-    izvjesce: 'službeni put',
+    izvjesce: CONFIG.IZVJESCE_OPCIJE[0],
     datum: '2025-02-10',
     relacija: 'RIJEKA'
   };
@@ -526,15 +547,8 @@ function createResponse(status, message, data = null) {
 // ============================================================================
 
 function testMultipleTrips() {
-  const izvjesceOpcije = [
-    'prijevoz do ureda',
-    'posjeta klijentu',
-    'službeni put',
-    'prijevoz na sastanak',
-    'inspekcijski nadzor',
-    'servisiranje vozila'
-  ];
-  
+  const izvjesceOpcije = CONFIG.IZVJESCE_OPCIJE;
+
   const relacije = ['RIJEKA', 'ZAGREB', 'SPLIT', 'RIJEKA-OPATIJA', 'PULA'];
   
   // Dodaj 20 vožnji
